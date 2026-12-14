@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://engineering.skyr.space/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/constraint-system/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/sidekiq-batch-enqueuer/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/large-scale-event-processing/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/resource-group-eligibility/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/notification-service-optimisation/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/high-volume-resource-apis/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/post-event-job-dispatch/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/event-lifecycle-capabilities/</loc></url>
+  <url><loc>https://engineering.skyr.space/projects/security-operational-health/</loc></url>
 </urlset>
